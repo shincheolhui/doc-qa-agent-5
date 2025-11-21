@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Env
+.venv/
+env/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Local data artifacts
+data/uploads/
+data/faiss_index/
+data/metadata.json
+*.faiss
+*.pkl
+
+# Environment variables
+.env
+
+# Logs
+*.log
+logs/
+
+# Tesseract / Poppler related large files (if any)
+poppler-*/
+tessdata/
