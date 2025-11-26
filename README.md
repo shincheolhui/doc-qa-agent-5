@@ -79,8 +79,10 @@ doc-qa-agent-5/
 ├─ config.py               # API Key, 모델명 등 환경 설정
 │
 ├─ data/
-│   ├─ uploads/            # 업로드된 PDF
-│   └─ index/              # 생성된 FAISS 인덱스, metadata.pkl
+│   ├─ faiss_index/        # 생성된 FAISS 인덱스(index.faiss, index.pkl)
+│   └─ uploads/            # 업로드된 PDF
+│
+├─ metadata.json           # 업로드된 PDF 파일의 메타데이터
 │
 └─ README.md
 
